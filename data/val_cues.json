@@ -1,0 +1,1202 @@
+[
+  {
+    "cue_id": "CUE-0058",
+    "raw_title": "Unregistered Demo Track 58",
+    "raw_artist": "Unknown Indie Artist 58",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 389.72,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0138",
+    "raw_title": "Wsate",
+    "raw_artist": "Micachu & the Shpes",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 236.04,
+    "noise_type": "typo",
+    "ground_truth_id": "0f5cfeb9-7ee0-418d-b2b8-ec18d2c38c05"
+  },
+  {
+    "cue_id": "CUE-0181",
+    "raw_title": "Ciimine",
+    "raw_artist": "NunogCanavarro",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 160.2,
+    "noise_type": "typo",
+    "ground_truth_id": "4cceddeb-4ffa-4368-ab17-513cd2f97673"
+  },
+  {
+    "cue_id": "CUE-0212",
+    "raw_title": "Unregistered Demo Track 212",
+    "raw_artist": "Unknown Indie Artist 212",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 66.34,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0253",
+    "raw_title": "Stop Tht Song",
+    "raw_artist": "Karak",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 365.31,
+    "noise_type": "typo",
+    "ground_truth_id": "8d628e46-80ed-4c66-95d8-c20e68a502db"
+  },
+  {
+    "cue_id": "CUE-0254",
+    "raw_title": "mkr huf bst",
+    "raw_artist": "starpause",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 156.34,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "a90bb80a-2b67-4047-8427-6887fe01a97f"
+  },
+  {
+    "cue_id": "CUE-0006",
+    "raw_title": "Thameshll",
+    "raw_artist": "Z\u2019VE",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 369.32,
+    "noise_type": "typo",
+    "ground_truth_id": "29f5ec9b-730f-495a-afb1-9eacc5265028"
+  },
+  {
+    "cue_id": "CUE-0262",
+    "raw_title": "Thameshell (Remix)",
+    "raw_artist": "Z\u2019EV",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 301.28,
+    "noise_type": "version_tag",
+    "ground_truth_id": "29f5ec9b-730f-495a-afb1-9eacc5265028"
+  },
+  {
+    "cue_id": "CUE-0104",
+    "raw_title": "Forma 5",
+    "raw_artist": "Turning Torso",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 337.5,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "b4e5baf2-0e41-4b3e-aad4-a12a362f18d8"
+  },
+  {
+    "cue_id": "CUE-0220",
+    "raw_title": "Petrol",
+    "raw_artist": "2/5 BZ",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 111.27,
+    "noise_type": "clean",
+    "ground_truth_id": "76c3d87f-f2e7-44b0-8ace-daa727227148"
+  },
+  {
+    "cue_id": "CUE-0211",
+    "raw_title": "Petrol 4",
+    "raw_artist": "2/5 BZ",
+    "raw_isrc": "XXZZ50851122",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 66.6,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "186e242b-07ca-4122-bc49-bb8259a5aeb0"
+  },
+  {
+    "cue_id": "CUE-0287",
+    "raw_title": "Fall",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "XXZZ99987086",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 399.95,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "41880ade-7d56-4f4c-9dc9-3ca988619786"
+  },
+  {
+    "cue_id": "CUE-0213",
+    "raw_title": "Suzieq (Dem Hunger Bowel Blood remix) (Remix)",
+    "raw_artist": "Gonjasufi",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 75.49,
+    "noise_type": "version_tag",
+    "ground_truth_id": "3640d4ff-05f5-4d1b-a313-8244163921d3"
+  },
+  {
+    "cue_id": "CUE-0156",
+    "raw_title": "Unregistered Demo Track 156",
+    "raw_artist": "Unknown Indie Artist 156",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 215.99,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0279",
+    "raw_title": "Nowhere",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 92.76,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "aeb42b9a-932d-4657-a779-8b0f62ec1230"
+  },
+  {
+    "cue_id": "CUE-0172",
+    "raw_title": "Petrol 7",
+    "raw_artist": "2/5 BZ",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 266.33,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "d932a656-a6dc-4834-bf76-685643a468f1"
+  },
+  {
+    "cue_id": "CUE-0250",
+    "raw_title": "[utitled]",
+    "raw_artist": "I..M.",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 185.18,
+    "noise_type": "typo",
+    "ground_truth_id": "65a0c06f-c6ae-4710-9627-8e3b340ac023"
+  },
+  {
+    "cue_id": "CUE-0043",
+    "raw_title": "Unregistered Demo Track 43",
+    "raw_artist": "Unknown Indie Artist 43",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 136.12,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0096",
+    "raw_title": "Samba do gringo paulista (Remix)",
+    "raw_artist": "Suba",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 298.72,
+    "noise_type": "version_tag",
+    "ground_truth_id": "275c846e-51a9-429e-ba50-0286c036b219"
+  },
+  {
+    "cue_id": "CUE-0055",
+    "raw_title": "Stop That Song",
+    "raw_artist": "Kayak",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 248.75,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "8d628e46-80ed-4c66-95d8-c20e68a502db"
+  },
+  {
+    "cue_id": "CUE-0125",
+    "raw_title": "Stukje 12 (Remix)",
+    "raw_artist": "Machinefabriek",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 263.86,
+    "noise_type": "version_tag",
+    "ground_truth_id": "10533272-c1ff-4b0c-9a24-8b9008c125c1"
+  },
+  {
+    "cue_id": "CUE-0013",
+    "raw_title": "Drumsuerballed",
+    "raw_artist": "ZEV",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 189.59,
+    "noise_type": "typo",
+    "ground_truth_id": "b8ace9bc-8997-4582-9913-232c042ede8d"
+  },
+  {
+    "cue_id": "CUE-0142",
+    "raw_title": "[untitled] (Radio Edit)",
+    "raw_artist": "Richard Youngs",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 475.33,
+    "noise_type": "version_tag",
+    "ground_truth_id": "123682d4-7815-4448-8572-5550335680b3"
+  },
+  {
+    "cue_id": "CUE-0180",
+    "raw_title": "Base Drums",
+    "raw_artist": "Z\u2019EV",
+    "raw_isrc": "XXZZ81621574",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 316.12,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "b11b7d8d-85a9-4170-8f93-f1bd0de569c1"
+  },
+  {
+    "cue_id": "CUE-0018",
+    "raw_title": "The Calip'hs Tea Party (Broadcast & The Focus Group \"Dednd\" remix)",
+    "raw_artist": "Gonjpsufi",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 86.87,
+    "noise_type": "typo",
+    "ground_truth_id": "182d2d79-232d-4032-b727-11681db42a2b"
+  },
+  {
+    "cue_id": "CUE-0299",
+    "raw_title": "LONELY STAR (Radio Edit)",
+    "raw_artist": "\u4e2d\u5cf6\u7f8e\u5609",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 426.01,
+    "noise_type": "version_tag",
+    "ground_truth_id": "0045f2c8-2a1f-4e59-915e-f7380a2ef75f"
+  },
+  {
+    "cue_id": "CUE-0185",
+    "raw_title": "Suzieq (Dem Hunger Bowel Blod remix)",
+    "raw_artist": "Gonjasufi",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 38.26,
+    "noise_type": "typo",
+    "ground_truth_id": "3640d4ff-05f5-4d1b-a313-8244163921d3"
+  },
+  {
+    "cue_id": "CUE-0266",
+    "raw_title": "Bruma",
+    "raw_artist": "Nuno Canavarro feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 395.27,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "9686a003-e4f9-4c67-97cc-cd100a15aae8"
+  },
+  {
+    "cue_id": "CUE-0268",
+    "raw_title": "OK",
+    "raw_artist": "Micachu & the Shpaes",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 367.28,
+    "noise_type": "typo",
+    "ground_truth_id": "3865f407-516f-4361-8883-8d5eb7e7449c"
+  },
+  {
+    "cue_id": "CUE-0294",
+    "raw_title": "DDIpC 02",
+    "raw_artist": "Miko\u0142aj uBgajak",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 463.9,
+    "noise_type": "typo",
+    "ground_truth_id": "426c7f31-fc72-43a5-889b-1287ab279377"
+  },
+  {
+    "cue_id": "CUE-0196",
+    "raw_title": "Ponder Ye",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "XXZZ23041121",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 302.58,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "8ddbbabc-e01f-4130-b83f-6631a595de76"
+  },
+  {
+    "cue_id": "CUE-0065",
+    "raw_title": "Crimine",
+    "raw_artist": "Nuno Canavarro",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 454.28,
+    "noise_type": "clean",
+    "ground_truth_id": "4cceddeb-4ffa-4368-ab17-513cd2f97673"
+  },
+  {
+    "cue_id": "CUE-0115",
+    "raw_title": "Unregistered Demo Track 115",
+    "raw_artist": "Unknown Indie Artist 115",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 105.3,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0184",
+    "raw_title": "Petrol 9",
+    "raw_artist": "2/5 BZ",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 336.79,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "293007da-87c1-4dfd-ba68-15fb35feb0a2"
+  },
+  {
+    "cue_id": "CUE-0158",
+    "raw_title": "[untitlrd]",
+    "raw_artist": "I.EmM.",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 325.62,
+    "noise_type": "typo",
+    "ground_truth_id": "cde75220-c43b-4e9b-aa30-affc55906d89"
+  },
+  {
+    "cue_id": "CUE-0243",
+    "raw_title": "One Way or Another",
+    "raw_artist": "Kayak",
+    "raw_isrc": "NLUM71700269",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 146.61,
+    "noise_type": "clean",
+    "ground_truth_id": "1b54f8af-4c5a-4ad6-ab1d-5915e2c2eb70"
+  },
+  {
+    "cue_id": "CUE-0177",
+    "raw_title": "Music Is Music (Live)",
+    "raw_artist": "Perky Chap",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 218.06,
+    "noise_type": "version_tag",
+    "ground_truth_id": "a02ab16c-efd8-448b-9b0a-d0476df1329e"
+  },
+  {
+    "cue_id": "CUE-0045",
+    "raw_title": "Petrol 5",
+    "raw_artist": "2/5 BZ",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 265.75,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "64922ad3-a261-42a5-87fa-15be126de335"
+  },
+  {
+    "cue_id": "CUE-0052",
+    "raw_title": "mkr huf bst",
+    "raw_artist": "starpause",
+    "raw_isrc": "XXZZ27566185",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 159.04,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "a90bb80a-2b67-4047-8427-6887fe01a97f"
+  },
+  {
+    "cue_id": "CUE-0249",
+    "raw_title": "Study 3",
+    "raw_artist": "Machinefabriek feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 112.68,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "5ec189ca-9c8a-4b70-8a26-23202e374892"
+  },
+  {
+    "cue_id": "CUE-0256",
+    "raw_title": "Brign It",
+    "raw_artist": "Felcita",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 110.86,
+    "noise_type": "typo",
+    "ground_truth_id": "109eaaa5-9dab-48f2-9145-0320ee97b3e1"
+  },
+  {
+    "cue_id": "CUE-0087",
+    "raw_title": "Thameshell",
+    "raw_artist": "Z\u2019EV",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 253.23,
+    "noise_type": "clean",
+    "ground_truth_id": "29f5ec9b-730f-495a-afb1-9eacc5265028"
+  },
+  {
+    "cue_id": "CUE-0258",
+    "raw_title": "Music for Supermarkets, Part 1",
+    "raw_artist": "Jean Mihel Jarre",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 341.32,
+    "noise_type": "typo",
+    "ground_truth_id": "47908b8a-29ec-4d41-8209-8e0100ac1dc5"
+  },
+  {
+    "cue_id": "CUE-0081",
+    "raw_title": "Racer (fean. Lavurn Lee)",
+    "raw_artist": "Fisihng",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 408.87,
+    "noise_type": "typo",
+    "ground_truth_id": "a683466e-0cd4-40c0-81c6-fbfae39dcc81"
+  },
+  {
+    "cue_id": "CUE-0152",
+    "raw_title": "Nachts in Berlin 5",
+    "raw_artist": "Qluster",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 30.65,
+    "noise_type": "clean",
+    "ground_truth_id": "22b948c1-4c4a-43d0-9980-18af40e43348"
+  },
+  {
+    "cue_id": "CUE-0116",
+    "raw_title": "L\u2019Inconnu du Placard",
+    "raw_artist": "N\u00f4ze",
+    "raw_isrc": "XXZZ25353091",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 123.64,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "22071c13-f192-4401-aac5-76ff5e6f3ffa"
+  },
+  {
+    "cue_id": "CUE-0235",
+    "raw_title": "Tone Float",
+    "raw_artist": "Organisation",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 213.33,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "f550fde7-1ace-4a13-9838-45c4fe6dd7ef"
+  },
+  {
+    "cue_id": "CUE-0039",
+    "raw_title": "Awakening",
+    "raw_artist": "Justin Walter",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 97.87,
+    "noise_type": "clean",
+    "ground_truth_id": "df9770e4-1db8-49d6-a966-44ddce13fda2"
+  },
+  {
+    "cue_id": "CUE-0059",
+    "raw_title": "Kobwebz (Jeremiah Jae remix)",
+    "raw_artist": "Gonjasufi",
+    "raw_isrc": "XXZZ45496015",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 271.55,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "3c8f7bb4-c885-48fd-8430-bc3a9c3ecdf3"
+  },
+  {
+    "cue_id": "CUE-0053",
+    "raw_title": "Mmmhm",
+    "raw_artist": "Felicita",
+    "raw_isrc": "XXZZ19736572",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 152.4,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "cc9b642d-a3cf-41e0-b369-115486379382"
+  },
+  {
+    "cue_id": "CUE-0029",
+    "raw_title": "Crimine (Live)",
+    "raw_artist": "Nuno Canavarro",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 210.03,
+    "noise_type": "version_tag",
+    "ground_truth_id": "4cceddeb-4ffa-4368-ab17-513cd2f97673"
+  },
+  {
+    "cue_id": "CUE-0054",
+    "raw_title": "Music for Supermarkets, Part 1",
+    "raw_artist": "Jean Michel Jarre",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 302.7,
+    "noise_type": "clean",
+    "ground_truth_id": "47908b8a-29ec-4d41-8209-8e0100ac1dc5"
+  },
+  {
+    "cue_id": "CUE-0100",
+    "raw_title": "[untitled]",
+    "raw_artist": "I.E.M.",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 145.72,
+    "noise_type": "clean",
+    "ground_truth_id": "cde75220-c43b-4e9b-aa30-affc55906d89"
+  },
+  {
+    "cue_id": "CUE-0203",
+    "raw_title": "Stukje 12",
+    "raw_artist": "Machinefabriek feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 170.52,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "10533272-c1ff-4b0c-9a24-8b9008c125c1"
+  },
+  {
+    "cue_id": "CUE-0228",
+    "raw_title": "Nachts in Berlin 6",
+    "raw_artist": "Qluster",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 181.43,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "92bf26c2-3ceb-4da5-b296-8699f70729e5"
+  },
+  {
+    "cue_id": "CUE-0001",
+    "raw_title": "Dednd (Agdm remix)",
+    "raw_artist": "Gonjasufi",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 59.97,
+    "noise_type": "clean",
+    "ground_truth_id": "3e3e602c-4ede-4d81-bc64-f3713dd5bd9f"
+  },
+  {
+    "cue_id": "CUE-0200",
+    "raw_title": "Lullabies & Nightmares",
+    "raw_artist": "Justin Walter",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 105.97,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "51f0987e-9416-4cb3-97a0-6be1fcec1f82"
+  },
+  {
+    "cue_id": "CUE-0060",
+    "raw_title": "I Saw Your Face",
+    "raw_artist": "Justin Walter",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 62.09,
+    "noise_type": "clean",
+    "ground_truth_id": "51010225-796b-4fd0-a555-5e5666e53cc2"
+  },
+  {
+    "cue_id": "CUE-0186",
+    "raw_title": "OK",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 382.9,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "3865f407-516f-4361-8883-8d5eb7e7449c"
+  },
+  {
+    "cue_id": "CUE-0137",
+    "raw_title": "Music Is Music",
+    "raw_artist": "Perky Chap",
+    "raw_isrc": "XXZZ87049595",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 364.31,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "a02ab16c-efd8-448b-9b0a-d0476df1329e"
+  },
+  {
+    "cue_id": "CUE-0173",
+    "raw_title": "[untitled] (Remix)",
+    "raw_artist": "Richard Youngs",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 471.0,
+    "noise_type": "version_tag",
+    "ground_truth_id": "3016f809-a1d2-41b5-b173-5050622e8606"
+  },
+  {
+    "cue_id": "CUE-0174",
+    "raw_title": "Petrol1 2",
+    "raw_artist": "2/5 ZB",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 374.95,
+    "noise_type": "typo",
+    "ground_truth_id": "7df74e85-7f50-4f7d-8fcc-cbdfdb2439df"
+  },
+  {
+    "cue_id": "CUE-0237",
+    "raw_title": "This Must Be It (This Could Be Thin White Duke remix) (Remix)",
+    "raw_artist": "R\u00f6yksopp",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 205.66,
+    "noise_type": "version_tag",
+    "ground_truth_id": "ea2bb483-5c6e-4dbb-8083-7ee76072af06"
+  },
+  {
+    "cue_id": "CUE-0028",
+    "raw_title": "Dream Weaving",
+    "raw_artist": "Justin Walter",
+    "raw_isrc": "XXZZ80823176",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 455.13,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "b509a96b-dbdf-424e-b282-cea98a843a37"
+  },
+  {
+    "cue_id": "CUE-0159",
+    "raw_title": "Thameshell (Acoustic)",
+    "raw_artist": "Z\u2019EV",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 269.45,
+    "noise_type": "version_tag",
+    "ground_truth_id": "29f5ec9b-730f-495a-afb1-9eacc5265028"
+  },
+  {
+    "cue_id": "CUE-0274",
+    "raw_title": "Music for Supermarkets, Part 1",
+    "raw_artist": "Jean Michel Jarre",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 38.62,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "47908b8a-29ec-4d41-8209-8e0100ac1dc5"
+  },
+  {
+    "cue_id": "CUE-0264",
+    "raw_title": "Wih",
+    "raw_artist": "Folicita",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 157.21,
+    "noise_type": "typo",
+    "ground_truth_id": "16448cca-c6b2-4bf1-8cee-e921cd932893"
+  },
+  {
+    "cue_id": "CUE-0038",
+    "raw_title": "DDINC 02 (Remix)",
+    "raw_artist": "Miko\u0142aj Bugajak",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 63.14,
+    "noise_type": "version_tag",
+    "ground_truth_id": "426c7f31-fc72-43a5-889b-1287ab279377"
+  },
+  {
+    "cue_id": "CUE-0037",
+    "raw_title": "This Must Be It (This Could Be Thin White Duke remix)",
+    "raw_artist": "R\u00f6yksopp",
+    "raw_isrc": "XXZZ55540424",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 314.41,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "ea2bb483-5c6e-4dbb-8083-7ee76072af06"
+  },
+  {
+    "cue_id": "CUE-0246",
+    "raw_title": "Sfmmoning the Bride",
+    "raw_artist": "Mon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 368.9,
+    "noise_type": "typo",
+    "ground_truth_id": "78d4fbb0-b958-4d26-a425-db841c8f5ee1"
+  },
+  {
+    "cue_id": "CUE-0135",
+    "raw_title": "FoxyF ormation",
+    "raw_artist": "MoonW iring Club",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 287.93,
+    "noise_type": "typo",
+    "ground_truth_id": "87a5437a-a086-447d-8467-2cd737be2594"
+  },
+  {
+    "cue_id": "CUE-0124",
+    "raw_title": "Sly Gavotte",
+    "raw_artist": "Moon Wiring Club feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 215.81,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "ba20440a-ae32-4b9c-ae57-582535a806c3"
+  },
+  {
+    "cue_id": "CUE-0204",
+    "raw_title": "Unregistered Demo Track 204",
+    "raw_artist": "Unknown Indie Artist 204",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 77.87,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0194",
+    "raw_title": "Unregistered Demo Track 194",
+    "raw_artist": "Unknown Indie Artist 194",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 360.74,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0189",
+    "raw_title": "Stukje 12",
+    "raw_artist": "Machinefabriek",
+    "raw_isrc": "XXZZ48605268",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 227.08,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "10533272-c1ff-4b0c-9a24-8b9008c125c1"
+  },
+  {
+    "cue_id": "CUE-0143",
+    "raw_title": "Ponder Ye",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "XXZZ38323322",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 358.36,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "8ddbbabc-e01f-4130-b83f-6631a595de76"
+  },
+  {
+    "cue_id": "CUE-0022",
+    "raw_title": "Racer (feat. Lavurn Lee)",
+    "raw_artist": "Fishing",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 349.94,
+    "noise_type": "clean",
+    "ground_truth_id": "a683466e-0cd4-40c0-81c6-fbfae39dcc81"
+  },
+  {
+    "cue_id": "CUE-0236",
+    "raw_title": "Holiday",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "XXZZ70606674",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 371.87,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "8ebbedc5-05bb-4a84-900b-5b11deb74502"
+  },
+  {
+    "cue_id": "CUE-0107",
+    "raw_title": "Bramelets",
+    "raw_artist": "ZE\u2019V",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 215.97,
+    "noise_type": "typo",
+    "ground_truth_id": "63c76736-a2e7-4672-bc3c-78679005fe3f"
+  },
+  {
+    "cue_id": "CUE-0105",
+    "raw_title": "LONELY STAR",
+    "raw_artist": "\u4e2d\u5cf6\u7f8e\u5609",
+    "raw_isrc": "JPN301001281",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 176.62,
+    "noise_type": "clean",
+    "ground_truth_id": "0045f2c8-2a1f-4e59-915e-f7380a2ef75f"
+  },
+  {
+    "cue_id": "CUE-0140",
+    "raw_title": "[unttled]",
+    "raw_artist": "I.E.d.",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 391.61,
+    "noise_type": "typo",
+    "ground_truth_id": "28502c7e-65ca-466b-b939-6cbe1a6d63be"
+  },
+  {
+    "cue_id": "CUE-0025",
+    "raw_title": "Love of Reign (Bear in Heaven remix)",
+    "raw_artist": "Gonjasufi",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 240.67,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "08985023-e421-4040-b81d-0aa0e3d2ceef"
+  },
+  {
+    "cue_id": "CUE-0267",
+    "raw_title": "Antiques Roadshow",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 131.79,
+    "noise_type": "clean",
+    "ground_truth_id": "fbedf504-8030-4762-8456-2925ed5aeb8f"
+  },
+  {
+    "cue_id": "CUE-0128",
+    "raw_title": "One Way or Another (Acoustic)",
+    "raw_artist": "Kayak",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 97.1,
+    "noise_type": "version_tag",
+    "ground_truth_id": "1b54f8af-4c5a-4ad6-ab1d-5915e2c2eb70"
+  },
+  {
+    "cue_id": "CUE-0145",
+    "raw_title": "Snne",
+    "raw_artist": "RivalgConsoles",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 203.19,
+    "noise_type": "typo",
+    "ground_truth_id": "9d827824-3926-4aae-a41e-7b785ad1f0b2"
+  },
+  {
+    "cue_id": "CUE-0027",
+    "raw_title": "[untitle]",
+    "raw_artist": "I..M.",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 277.52,
+    "noise_type": "typo",
+    "ground_truth_id": "28502c7e-65ca-466b-b939-6cbe1a6d63be"
+  },
+  {
+    "cue_id": "CUE-0198",
+    "raw_title": "Hollow Love",
+    "raw_artist": "Twin Peaks feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 27.61,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "87c0707a-7dab-4cfa-9629-14c46bdfd73e"
+  },
+  {
+    "cue_id": "CUE-0221",
+    "raw_title": "[untitled]",
+    "raw_artist": "Richard Youngs feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 125.99,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "123682d4-7815-4448-8572-5550335680b3"
+  },
+  {
+    "cue_id": "CUE-0033",
+    "raw_title": "Music for Supermakets, Part 1",
+    "raw_artist": "Jean richel Jarre",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 435.74,
+    "noise_type": "typo",
+    "ground_truth_id": "47908b8a-29ec-4d41-8209-8e0100ac1dc5"
+  },
+  {
+    "cue_id": "CUE-0015",
+    "raw_title": "Holidays MRR remix)",
+    "raw_artist": "Gotjasufi",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 245.64,
+    "noise_type": "typo",
+    "ground_truth_id": "b093cd28-bdf4-4106-ba74-cd933268198e"
+  },
+  {
+    "cue_id": "CUE-0282",
+    "raw_title": "Pulses ofuInformation",
+    "raw_artist": "Rival onsoles",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 273.13,
+    "noise_type": "typo",
+    "ground_truth_id": "0f9644c8-b0f2-4480-a38e-8136233357f6"
+  },
+  {
+    "cue_id": "CUE-0233",
+    "raw_title": "Fatal Divite",
+    "raw_artist": "Mega Dirve",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 81.42,
+    "noise_type": "typo",
+    "ground_truth_id": "59a1b132-973b-4bbc-8e2a-037e61c438e8"
+  },
+  {
+    "cue_id": "CUE-0066",
+    "raw_title": "Holiday",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 184.79,
+    "noise_type": "clean",
+    "ground_truth_id": "8ebbedc5-05bb-4a84-900b-5b11deb74502"
+  },
+  {
+    "cue_id": "CUE-0063",
+    "raw_title": "Easy",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 372.88,
+    "noise_type": "clean",
+    "ground_truth_id": "29d6a667-a4ab-4cef-8096-a399187f2ffd"
+  },
+  {
+    "cue_id": "CUE-0023",
+    "raw_title": "Ponder Ye",
+    "raw_artist": "Moon Wiring Club feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 249.6,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "8ddbbabc-e01f-4130-b83f-6631a595de76"
+  },
+  {
+    "cue_id": "CUE-0217",
+    "raw_title": "Unregistered Demo Track 217",
+    "raw_artist": "Unknown Indie Artist 217",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 412.35,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0003",
+    "raw_title": "You Know",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 24.42,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "52c7d7e5-f884-40fb-bf8b-325501a3936e"
+  },
+  {
+    "cue_id": "CUE-0283",
+    "raw_title": "On My Side",
+    "raw_artist": "Turboweekend",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 78.19,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "8990a310-941b-4946-907a-5686f5170b10"
+  },
+  {
+    "cue_id": "CUE-0247",
+    "raw_title": "Sop That Song",
+    "raw_artist": "Kmyak",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 368.81,
+    "noise_type": "typo",
+    "ground_truth_id": "8d628e46-80ed-4c66-95d8-c20e68a502db"
+  },
+  {
+    "cue_id": "CUE-0035",
+    "raw_title": "Summoning the Bride",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 320.4,
+    "noise_type": "clean",
+    "ground_truth_id": "78d4fbb0-b958-4d26-a425-db841c8f5ee1"
+  },
+  {
+    "cue_id": "CUE-0273",
+    "raw_title": "Stukje 12",
+    "raw_artist": "Machinefabriek",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 249.43,
+    "noise_type": "clean",
+    "ground_truth_id": "10533272-c1ff-4b0c-9a24-8b9008c125c1"
+  },
+  {
+    "cue_id": "CUE-0130",
+    "raw_title": "Blitter Baiter",
+    "raw_artist": "St\u00e0rpause",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 240.65,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "88d033bd-48d9-43f1-80eb-0236554c39de"
+  },
+  {
+    "cue_id": "CUE-0289",
+    "raw_title": "DDNC 02",
+    "raw_artist": "Mik\u0142aj Bugajak",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 112.24,
+    "noise_type": "typo",
+    "ground_truth_id": "426c7f31-fc72-43a5-889b-1287ab279377"
+  },
+  {
+    "cue_id": "CUE-0119",
+    "raw_title": "Unregistered Demo Track 119",
+    "raw_artist": "Unknown Indie Artist 119",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 281.47,
+    "noise_type": "non_catalog",
+    "ground_truth_id": null
+  },
+  {
+    "cue_id": "CUE-0067",
+    "raw_title": "One Way or Another",
+    "raw_artist": "Kayak",
+    "raw_isrc": "NLUM71700269",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 156.26,
+    "noise_type": "clean",
+    "ground_truth_id": "1b54f8af-4c5a-4ad6-ab1d-5915e2c2eb70"
+  },
+  {
+    "cue_id": "CUE-0222",
+    "raw_title": "Dednd (gdm remix)",
+    "raw_artist": "Gonasufi",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 400.35,
+    "noise_type": "typo",
+    "ground_truth_id": "3e3e602c-4ede-4d81-bc64-f3713dd5bd9f"
+  },
+  {
+    "cue_id": "CUE-0176",
+    "raw_title": "Foxy Formation",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 29.33,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "87a5437a-a086-447d-8467-2cd737be2594"
+  },
+  {
+    "cue_id": "CUE-0179",
+    "raw_title": "Dressing Up Box",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 465.59,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "9a35eca6-93d2-4e4c-bd90-40599d58c967"
+  },
+  {
+    "cue_id": "CUE-0097",
+    "raw_title": "Nachts in Berlin 6 (Acoustic)",
+    "raw_artist": "Qluster",
+    "raw_isrc": "",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 360.03,
+    "noise_type": "version_tag",
+    "ground_truth_id": "92bf26c2-3ceb-4da5-b296-8699f70729e5"
+  },
+  {
+    "cue_id": "CUE-0261",
+    "raw_title": "Top Floor",
+    "raw_artist": "Micachu & the Shapes",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 21.76,
+    "noise_type": "clean",
+    "ground_truth_id": "3ded3bf5-273d-4af3-b75a-bfd0276a4d03"
+  },
+  {
+    "cue_id": "CUE-0136",
+    "raw_title": "Ftal Divide",
+    "raw_artist": "Mega urive",
+    "raw_isrc": "",
+    "pro_society": "BMI (US)",
+    "simulated_royalty_gbp": 18.62,
+    "noise_type": "typo",
+    "ground_truth_id": "59a1b132-973b-4bbc-8e2a-037e61c438e8"
+  },
+  {
+    "cue_id": "CUE-0290",
+    "raw_title": "My Only Friund (Hezus remix)",
+    "raw_artist": "Gonjausfi",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 380.84,
+    "noise_type": "typo",
+    "ground_truth_id": "9d404e95-f964-404d-a0ba-162166bb4df3"
+  },
+  {
+    "cue_id": "CUE-0057",
+    "raw_title": "Sly Gavotte",
+    "raw_artist": "Moon Wiring Club",
+    "raw_isrc": "",
+    "pro_society": "SACEM (FR)",
+    "simulated_royalty_gbp": 266.23,
+    "noise_type": "missing_isrc",
+    "ground_truth_id": "ba20440a-ae32-4b9c-ae57-582535a806c3"
+  },
+  {
+    "cue_id": "CUE-0205",
+    "raw_title": "Monster (Acoustic)",
+    "raw_artist": "Rival Consoles",
+    "raw_isrc": "",
+    "pro_society": "SOCAN (CA)",
+    "simulated_royalty_gbp": 350.93,
+    "noise_type": "version_tag",
+    "ground_truth_id": "fb9b74d3-373a-4e46-9f3a-8e05ddd6cc70"
+  },
+  {
+    "cue_id": "CUE-0133",
+    "raw_title": "One Way or Anotehr",
+    "raw_artist": "Kaayk",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 478.42,
+    "noise_type": "typo",
+    "ground_truth_id": "1b54f8af-4c5a-4ad6-ab1d-5915e2c2eb70"
+  },
+  {
+    "cue_id": "CUE-0077",
+    "raw_title": "Bracelets",
+    "raw_artist": "Z\u2019EV feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "ASCAP (US)",
+    "simulated_royalty_gbp": 216.23,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "63c76736-a2e7-4672-bc3c-78679005fe3f"
+  },
+  {
+    "cue_id": "CUE-0126",
+    "raw_title": "Awakening (Radio Edit)",
+    "raw_artist": "Justin Walter",
+    "raw_isrc": "",
+    "pro_society": "JASRAC (JP)",
+    "simulated_royalty_gbp": 289.28,
+    "noise_type": "version_tag",
+    "ground_truth_id": "df9770e4-1db8-49d6-a966-44ddce13fda2"
+  },
+  {
+    "cue_id": "CUE-0072",
+    "raw_title": "Forma 2",
+    "raw_artist": "Turning Torso feat. Guest",
+    "raw_isrc": "",
+    "pro_society": "PRS for Music (UK)",
+    "simulated_royalty_gbp": 62.59,
+    "noise_type": "feat_swap",
+    "ground_truth_id": "dfd7d019-72dd-424d-88fc-20c1b5aac7fd"
+  },
+  {
+    "cue_id": "CUE-0049",
+    "raw_title": "\"Robby, Make Me a Gown\"",
+    "raw_artist": "Louis and Bebe Barron",
+    "raw_isrc": "",
+    "pro_society": "GEMA (DE)",
+    "simulated_royalty_gbp": 428.65,
+    "noise_type": "clean",
+    "ground_truth_id": "126d3596-e759-4370-8fe9-59efc6858235"
+  },
+  {
+    "cue_id": "CUE-0232",
+    "raw_title": "Music for Supermarkets, Part 1",
+    "raw_artist": "Jean Michel Jarre",
+    "raw_isrc": "XXZZ20843514",
+    "pro_society": "APRA AMCOS (AU)",
+    "simulated_royalty_gbp": 241.45,
+    "noise_type": "conflicting_isrc",
+    "ground_truth_id": "47908b8a-29ec-4d41-8209-8e0100ac1dc5"
+  }
+]

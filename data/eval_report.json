@@ -1,0 +1,13 @@
+{
+  "total_records": 180,
+  "precision_at_1": 0.9308,
+  "recall_at_5": 0.9937,
+  "auto_match_precision": 0.9549,
+  "false_auto_matches": 6,
+  "auto_match_pct": 73.89,
+  "human_review_pct": 13.33,
+  "unmatched_pct": 12.78,
+  "avg_latency_ms": 12.15,
+  "simulated_royalties_identified_gbp": 31850.45,
+  "simulated_royalties_misassigned_gbp": 1572.45
+}
